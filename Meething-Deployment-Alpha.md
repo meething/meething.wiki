@@ -6,10 +6,10 @@ Meething is designed as a browser-only application.
 * Service Operators should install/run all the supernode elements.
 
 ### Node Ingredients
-* [*] Gun Meething
+* [x] Gun Meething
 
 ### SuperNode Ingredients
-* [*] Gun Meething
+* [x] Gun Meething
 * [x] Gun Multisocket Server
 * [x] CoTurn Server
 * [ ] Medooze SFU
