@@ -17,7 +17,9 @@ WorkFlow to keep Glitch up to date with latest master for Testing
 6. Change the right hand side from "yourUsername/webRTC-gun" to "meething/webRTC" so it results in "yourUsername/webRTC-gun" "master" <-- "meething/webRTC-gun" "master"
 7. Create Pull Request
 8. If you haven't modified any code, a green button should appear to 'Automatic Merge possible' you can then click on "Merge Pull Request"
+
 -- After merge is complete --
+
 9. Update glitch by importing from "yourUsername/webRTC-gun"
 10. In top left on click on "Show me" to use the your now updated glitch instance
 
