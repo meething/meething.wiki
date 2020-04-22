@@ -72,8 +72,7 @@ turn:stun.domain.com
 ```
 ##### Output Example
 The tool should return both `srflx` and `relay` candidates
-```
-Time 	Component 	Type 	Foundation 	Protocol 	Address 	Port 	Priority
+<pre>
 0.005	1	host	0	udp	f64e6390-6340-45ef-a734-550c936a906e.local	60409	126 | 32512 | 255
 0.006	1	host	4	tcp	f64e6390-6340-45ef-a734-550c936a906e.local	9	125 | 32704 | 255
 0.006	2	host	0	udp	f64e6390-6340-45ef-a734-550c936a906e.local	60410	126 | 32512 | 254
@@ -83,7 +82,7 @@ Time 	Component 	Type 	Foundation 	Protocol 	Address 	Port 	Priority
 0.092	2	srflx	1	udp	xx.xx.xx.xx	60410	100 | 32543 | 254
 0.126	2	relay	3	udp	yy.yy.yy.yy	56838	5 | 32542 | 254
 0.126	Done
-```
+</pre>
 
 ---------------
 
