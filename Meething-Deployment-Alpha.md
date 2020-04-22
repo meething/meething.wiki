@@ -16,7 +16,7 @@ Meething is designed as a browser-only application.
 
 ---------------
 
-<img src=https://user-images.githubusercontent.com/1423657/79577881-b6ae2480-80c5-11ea-925c-8d69c2168613.png width=200 />
+<img src=https://user-images.githubusercontent.com/1423657/79577881-b6ae2480-80c5-11ea-925c-8d69c2168613.png width=100 />
 
 ### TURN/STUN Server
 We will install and configure `coturn` as STUN/TURN server for our stack
@@ -87,7 +87,7 @@ Time 	Component 	Type 	Foundation 	Protocol 	Address 	Port 	Priority
 
 ---------------
 
-<img src=https://user-images.githubusercontent.com/1423657/79577881-b6ae2480-80c5-11ea-925c-8d69c2168613.png width=200 />
+<img src=https://user-images.githubusercontent.com/1423657/79577881-b6ae2480-80c5-11ea-925c-8d69c2168613.png width=100 />
 
 ### Gun Multisocket
 Gun MultiSocket provides an ephemeral stack of Gun instances for Meething group/room isolation on the fly 
@@ -124,7 +124,7 @@ The server should be responding at `https://meething.domain.com:8765/gun`
  
 ---------------
 
-<img src=https://user-images.githubusercontent.com/1423657/79577881-b6ae2480-80c5-11ea-925c-8d69c2168613.png width=200 />
+<img src=https://user-images.githubusercontent.com/1423657/79577881-b6ae2480-80c5-11ea-925c-8d69c2168613.png width=100 />
 
 ### Gun Meething
 Gun Meething sits on top of the stack and provides API/UI and user access to the video conference bridge
