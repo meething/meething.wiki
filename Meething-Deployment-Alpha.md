@@ -1,7 +1,9 @@
 <img src="https://camo.githubusercontent.com/057efe39855e1a06d6c7f264c4545fc435954717/68747470733a2f2f692e696d6775722e636f6d2f585337396654432e706e67"/>
 
 # MEETHING NODE
-For simple deployments and decentralized nodes, only the regular Node should be installed. SuperNodes are for network ops.
+Meething is designed as a browser-only application. 
+* Regular users should only install/run a simple node with  `webrtc-gun`.
+* Service Operators should install/run all the supernode elements.
 
 ### Node Ingredients
 * [*] Gun Meething
