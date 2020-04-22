@@ -42,8 +42,8 @@ listening-port=3478
 tls-listening-port=5349
 alt-listening-port=0
 alt-tls-listening-port=0
-listening-ip=10.20.30.40
-external-ip=10.20.30.40
+#listening-ip=10.20.30.40
+#external-ip=10.20.30.40
 min-port=49152
 max-port=65535
 lt-cred-mech
