@@ -12,7 +12,7 @@ Meething is designed as a browser-only application.
 * [x] Gun Meething
 * [x] Gun Multisocket Server
 * [x] CoTurn Server
-* [ ] Medooze SFU
+* [x] Mediasoup SFU
 
 ---------------
 
@@ -150,7 +150,6 @@ Edit the desired parameters in `meething.config.js`
 ```
 
 ##### Testing
-The server should respond at `https://meething.domain.com`
-
+The server should respond at `https://us.meething.space
 
 ---------------
